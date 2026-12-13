@@ -1,0 +1,314 @@
+{
+  "voice.aa": {
+    "sounds": [
+      {
+        "name": "repo:voice/aa",
+        "preload": true
+      }
+    ]
+  },
+  "voice.ae": {
+    "sounds": [
+      {
+        "name": "repo:voice/ae",
+        "preload": true
+      }
+    ]
+  },
+  "voice.ah": {
+    "sounds": [
+      {
+        "name": "repo:voice/ah",
+        "preload": true
+      }
+    ]
+  },
+  "voice.ao": {
+    "sounds": [
+      {
+        "name": "repo:voice/ao",
+        "preload": true
+      }
+    ]
+  },
+  "voice.aw": {
+    "sounds": [
+      {
+        "name": "repo:voice/aw",
+        "preload": true
+      }
+    ]
+  },
+  "voice.ay": {
+    "sounds": [
+      {
+        "name": "repo:voice/ay",
+        "preload": true
+      }
+    ]
+  },
+  "voice.b": {
+    "sounds": [
+      {
+        "name": "repo:voice/b",
+        "preload": true
+      }
+    ]
+  },
+  "voice.ch": {
+    "sounds": [
+      {
+        "name": "repo:voice/ch",
+        "preload": true
+      }
+    ]
+  },
+  "voice.d": {
+    "sounds": [
+      {
+        "name": "repo:voice/d",
+        "preload": true
+      }
+    ]
+  },
+  "voice.dh": {
+    "sounds": [
+      {
+        "name": "repo:voice/dh",
+        "preload": true
+      }
+    ]
+  },
+  "voice.eh": {
+    "sounds": [
+      {
+        "name": "repo:voice/eh",
+        "preload": true
+      }
+    ]
+  },
+  "voice.er": {
+    "sounds": [
+      {
+        "name": "repo:voice/er",
+        "preload": true
+      }
+    ]
+  },
+  "voice.ey": {
+    "sounds": [
+      {
+        "name": "repo:voice/ey",
+        "preload": true
+      }
+    ]
+  },
+  "voice.f": {
+    "sounds": [
+      {
+        "name": "repo:voice/f",
+        "preload": true
+      }
+    ]
+  },
+  "voice.g": {
+    "sounds": [
+      {
+        "name": "repo:voice/g",
+        "preload": true
+      }
+    ]
+  },
+  "voice.hh": {
+    "sounds": [
+      {
+        "name": "repo:voice/hh",
+        "preload": true
+      }
+    ]
+  },
+  "voice.ih": {
+    "sounds": [
+      {
+        "name": "repo:voice/ih",
+        "preload": true
+      }
+    ]
+  },
+  "voice.iy": {
+    "sounds": [
+      {
+        "name": "repo:voice/iy",
+        "preload": true
+      }
+    ]
+  },
+  "voice.jh": {
+    "sounds": [
+      {
+        "name": "repo:voice/jh",
+        "preload": true
+      }
+    ]
+  },
+  "voice.k": {
+    "sounds": [
+      {
+        "name": "repo:voice/k",
+        "preload": true
+      }
+    ]
+  },
+  "voice.l": {
+    "sounds": [
+      {
+        "name": "repo:voice/l",
+        "preload": true
+      }
+    ]
+  },
+  "voice.m": {
+    "sounds": [
+      {
+        "name": "repo:voice/m",
+        "preload": true
+      }
+    ]
+  },
+  "voice.n": {
+    "sounds": [
+      {
+        "name": "repo:voice/n",
+        "preload": true
+      }
+    ]
+  },
+  "voice.ng": {
+    "sounds": [
+      {
+        "name": "repo:voice/ng",
+        "preload": true
+      }
+    ]
+  },
+  "voice.ow": {
+    "sounds": [
+      {
+        "name": "repo:voice/ow",
+        "preload": true
+      }
+    ]
+  },
+  "voice.oy": {
+    "sounds": [
+      {
+        "name": "repo:voice/oy",
+        "preload": true
+      }
+    ]
+  },
+  "voice.p": {
+    "sounds": [
+      {
+        "name": "repo:voice/p",
+        "preload": true
+      }
+    ]
+  },
+  "voice.r": {
+    "sounds": [
+      {
+        "name": "repo:voice/r",
+        "preload": true
+      }
+    ]
+  },
+  "voice.s": {
+    "sounds": [
+      {
+        "name": "repo:voice/s",
+        "preload": true
+      }
+    ]
+  },
+  "voice.sh": {
+    "sounds": [
+      {
+        "name": "repo:voice/sh",
+        "preload": true
+      }
+    ]
+  },
+  "voice.t": {
+    "sounds": [
+      {
+        "name": "repo:voice/t",
+        "preload": true
+      }
+    ]
+  },
+  "voice.th": {
+    "sounds": [
+      {
+        "name": "repo:voice/th",
+        "preload": true
+      }
+    ]
+  },
+  "voice.uh": {
+    "sounds": [
+      {
+        "name": "repo:voice/uh",
+        "preload": true
+      }
+    ]
+  },
+  "voice.uw": {
+    "sounds": [
+      {
+        "name": "repo:voice/uw",
+        "preload": true
+      }
+    ]
+  },
+  "voice.v": {
+    "sounds": [
+      {
+        "name": "repo:voice/v",
+        "preload": true
+      }
+    ]
+  },
+  "voice.w": {
+    "sounds": [
+      {
+        "name": "repo:voice/w",
+        "preload": true
+      }
+    ]
+  },
+  "voice.y": {
+    "sounds": [
+      {
+        "name": "repo:voice/y",
+        "preload": true
+      }
+    ]
+  },
+  "voice.z": {
+    "sounds": [
+      {
+        "name": "repo:voice/z",
+        "preload": true
+      }
+    ]
+  },
+  "voice.zh": {
+    "sounds": [
+      {
+        "name": "repo:voice/zh",
+        "preload": true
+      }
+    ]
+  }
+}

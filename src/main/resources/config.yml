@@ -1,0 +1,87 @@
+# REPO - config.yml. Every option has a working default; /repo reload re-reads this file.
+# A value that is missing or out of range is an error (shown in the console with the option's name) - nothing is
+# silently replaced by another value.
+
+model:
+  # models/<file>.bbmodel in plugins/REPO/ replaces every player's body. It must have the animations idle, walk, speak
+  # and interact (see the README for the bones). A copy of the default model is written there on the first start;
+  # edit it in Blockbench and run /repo reload.
+  file: "player"
+  # Block scale of the model (1.0 = as designed in Blockbench, 16 px per block). 0.9375 turns a 32 px tall
+  # Steve-style model into a 1.8 block player, like vanilla.
+  scale: 0.9375
+  # Which side of the Blockbench model is its front: "north" (-Z, where Blockbench puts the front) or "south".
+  front: "north"
+  # Blockbench 4.x and 5.x write animation signs differently: "auto" decides by the file's format version, or "4" / "5".
+  animation-sign-mode: "auto"
+
+render:
+  # The model is moved and posed every this many ticks (1 = every tick).
+  update-interval-ticks: 1
+  # Client-side smoothing of every move / pose change, in ticks (at least the update interval).
+  smoothing-ticks: 2
+  # Blocks. Multiplied by the client's entity distance setting.
+  view-range: 1.5
+  # Crossfade between idle and walk, in ticks.
+  crossfade-ticks: 4
+  # false: you do not see your own model (in first person its head would be in front of the camera).
+  own-model-visible: false
+
+animation:
+  # The walk clip plays at its authored speed while a player moves at this many blocks per second (a vanilla walk is 4.317).
+  walk-reference-speed: 4.317
+  # Horizontal speed in blocks per second above which a player counts as walking (idle below).
+  walk-threshold: 0.35
+  # The head turns up to this many degrees away from the body, then the body follows.
+  max-head-turn: 50.0
+  # How fast the body turns to face where the head looks while walking, degrees per tick.
+  body-turn-rate: 25.0
+  # Ticks the speak and interact clips fade in and out over.
+  overlay-fade-ticks: 2
+
+tts:
+  # Chat messages are spoken by the same phoneme voice SCP-049 and SCP-079 use.
+  enabled: true
+  # Blocks. Only players this close to the speaker hear the message.
+  range: 10.0
+  # Blocks. Closer than this the voice is at full volume; further away it falls off as reference / distance,
+  # and fades out over the last 20% of the range so it never cuts off.
+  reference-distance: 2.0
+  volume: 1.0
+  # 0.5 - 2.0
+  pitch: 1.15
+  # How much each word's pitch varies (0 - 0.3).
+  pitch-variation: 0.04
+  # Does the speaker hear their own voice?
+  hear-self: false
+  # Characters of one message that are spoken; the rest is left out.
+  max-length: 200
+  # Messages from one player that may wait while an earlier one is still being spoken; further ones are dropped, oldest first.
+  max-queued: 3
+
+movement:
+  # Survival and adventure players can only walk: no sprinting, no jumping. Creative (and spectator) players are free.
+  # Sprinting is stopped by holding the player's food level at 6 (the client refuses to sprint at 6 or less), so hunger
+  # and eating do nothing while this is on, and the player's real food level is put back when they are no longer restricted.
+  walk-only: true
+  # Without food, vanilla health regeneration stops. Walk-only players heal 1 health every this many ticks instead (0 = no healing).
+  regen-ticks: 160
+
+resource-pack:
+  # Built-in HTTP server that serves generated/pack.zip.
+  http-port: 8766
+  bind-address: "0.0.0.0"
+  # Host written into the URL clients download from. Empty = server-ip from server.properties, else the first
+  # site-local address of this machine (the console prints the exact URL).
+  public-host: ""
+  # The model and the voice are in the pack, so it is required: a player who declines is kicked.
+  required: true
+  prompt: "REPO's player model and voice"
+  # pack.mcmeta: 26.3 is resource pack format 97.
+  format-min: 97
+  format-max: 97
+  description: "REPO"
+
+debug:
+  # Verbose log lines (ignored keyframes, pack build details, spoken lines).
+  enabled: false

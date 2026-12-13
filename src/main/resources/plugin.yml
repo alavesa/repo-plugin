@@ -1,0 +1,17 @@
+name: REPO
+version: '${version}'
+main: fi.alavesa.repo.RepoPlugin
+api-version: '26.3'
+description: Proximity text-to-speech chat and a Blockbench player model with idle, walk, speak and interact animations
+author: Piia Alavesa
+load: POSTWORLD
+
+commands:
+  repo:
+    description: REPO admin commands
+    usage: /repo <reload|say|status>
+
+permissions:
+  repo.admin:
+    description: Every /repo command
+    default: op
